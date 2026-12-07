@@ -4,7 +4,7 @@
 
 - 原作者：`xiaotuzaizi`
 - 持久化修复：`WorldLeader`
-- Package ID：`xiaotuzaizi.AutoNutrientPaste`
+- Package ID：`worldleader.autonutrientpaste`
 - 目标游戏版本：RimWorld 1.6 / 1.7
 
 ## 本版本修复
